@@ -13,11 +13,60 @@ XReflection is a neat toolbox tailored for single-image reflection removal(SIRR)
 
 
 ---
-## 🏆 Award
+## 🏆 Awards & Competition Highlights
 
-Equipped with XReflection, our team won the 1st place in the NTIRE 2025 Challenge on Single Image Reflection Removal in the Wild.
+### NTIRE 2025 Challenge on Single Image Reflection Removal in the Wild
+Equipped with XReflection, our team won the **1st place** in the NTIRE 2025 Challenge on Single Image Reflection Removal in the Wild.
 
 <div align="center"><img src="docs/_static/NTIRE.png" alt="NTIRE 2025 Award" width="80%"/></div>
+
+<br>
+
+### NTIRE 2026 Challenge on Single Image Reflection Removal in the Wild
+In the [NTIRE 2026 Challenge on Single Image Reflection Removal in the Wild](https://arxiv.org/abs/2604.10321) (CVPRW 2026, [Leaderboard](https://github.com/caijie0620/OpenRR-5k)), **5 out of the 6 award-winning teams** (including all Top-3 winners) built upon **XReflection** and/or its core **RDNet** architecture.
+
+#### Top-2 Winners
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <br>
+      <a href="https://www.intsig.com/en/">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./docs/_static/logo_intsig_dark.svg">
+          <img src="./docs/_static/logo_intsig.svg" alt="INTSIG Logo" height="44">
+        </picture>
+      </a>
+      <br><br>
+      <strong>🥇 1st Prize (Rank 1) — RRay</strong><br>
+      <sub>Intsig Information Co., Ltd.</sub><br><br>
+      <code>RdNafNet</code> (RDNet + NAFNet, using XReflection data &amp; resources)<br>
+      <strong>1st</strong> Subjective (4.45) &amp; <strong>1st</strong> PSNR (36.17 dB)
+      <br><br>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <br>
+      <a href="https://mp.weixin.qq.com/s/OwkKXKNkT_8pbc2LRtFQuA">
+        <img src="./docs/_static/logo_xiaomi.svg" alt="Xiaomi Logo" height="44">
+      </a>
+      <br><br>
+      <strong>🥈 2nd Prize (Rank 2) — Xreflect Master</strong><br>
+      <sub>MiLM Plus, Xiaomi Inc.</sub><br><br>
+      Built on <strong>XReflection</strong> + RDNet (FocalNet-XL) &amp; Diffusion Distillation<br>
+      <strong>1st</strong> SSIM (0.9776), LPIPS (0.0210), DISTS (0.0127) · Subjective 4.31
+      <br><br>
+    </td>
+  </tr>
+</table>
+
+#### Other Teams Built on XReflection / RDNet
+
+| Prize / Rank | Team | Affiliation | Usage | Highlights |
+|---|---|---|---|---|
+| 🥈 2nd Prize (Rank 3) | **AIIALab** | Harbin Institute of Technology | **XReflection** framework + RDNet | `MS-RDNet` with adversarial perception & depth-consistency merging (Subjective 4.23, PSNR 35.38 dB) |
+| 🥉 3rd Prize (Rank 5) | **YuFans** | NUS & Zhejiang University | RDNet (XReflection model zoo) | Frequency-aware fine-tuning (FFL) + SWA + 8× TTA on OpenRR-5k only (Subjective 3.59, PSNR 34.91 dB) |
+| 🥉 3rd Prize (Rank 6) | **KLETech-CEVI** | KLE Technological University (CEVI) | **XReflection** framework ([Code](https://github.com/CeviKle/NTIRE2026-KLETech-CEVI-SIRR)) | XReflection-based hierarchical encoder–decoder (Subjective 3.57, PSNR 34.54 dB) |
+| Late Sub. | **ACVLAB** | NYCU, NCKU & NVIDIA | RDNet (XReflection model zoo) | `RDNet+` with frozen DINOv2 semantic prior (PSNR 31.69 dB) |
 
 <br>
 
