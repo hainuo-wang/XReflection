@@ -126,7 +126,10 @@ If you find XReflection useful in your research or work, please consider citing:
 ---
 ## 🙏 License and Acknowledgement
 
-This project is licensed under the Apache License 2.0. See the [LICENSE](LICENSE.md) file for details.
+This project (both source code and the pretrained checkpoints released by the XReflection team) is licensed under the Apache License 2.0. See the [LICENSE](LICENSE) file for details.
+
+Please note that third-party code components retain their respective open-source licenses (e.g., Apache 2.0 / MIT), and the released pretrained checkpoints are trained/initialized using publicly available academic datasets (e.g., Pascal VOC, Zhang *et al.*, IBCLN) and upstream pretrained backbones. Users planning commercial distribution should independently verify compliance with the terms of those upstream datasets and pretrained components.
+
 The authors would express gratitude to the computational resource support from Google's TPU Research Cloud.
 
 

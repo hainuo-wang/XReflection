@@ -89,11 +89,13 @@ setup(
     version='0.1',
     description='An Easy-to-use Toolbox for Single-image Reflection Removal',
     author='Mingjia Li, Hainuo Wang, Jiarui Wang, Qiming Hu and Xiaojie Guo',
+    license='Apache-2.0',
     packages=find_packages(),
     ext_modules=ext_modules_list,
     install_requires=install_requires_list,
     setup_requires=setup_requires_list,
     classifiers=[
+        'License :: OSI Approved :: Apache Software License',
         'Programming Language :: Python :: 3',
         'Programming Language :: C++',
         'Operating System :: OS Independent',

@@ -25,13 +25,13 @@ authors = [
 ]
 readme = "README.md"  # It's good practice to have a README file.
 requires-python = ">=3.6"
+license = { file = "LICENSE" }
 classifiers = [
+    'License :: OSI Approved :: Apache Software License',
     'Programming Language :: Python :: 3',
     'Programming Language :: C++',
     'Operating System :: OS Independent',
 ]
-# A license was not specified in setup.py. It is highly recommended to add one.
-# For example: license = { text = "MIT" }
 
 # --- Dependencies ---
 # This list is a consolidated version from requirements.txt and setup.py.
