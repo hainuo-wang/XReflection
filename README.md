@@ -61,12 +61,75 @@ In the [NTIRE 2026 Challenge on Single Image Reflection Removal in the Wild](htt
 
 #### Other Teams Built on XReflection / RDNet
 
-| Prize / Rank | Team | Affiliation | Usage | Highlights |
-|---|---|---|---|---|
-| 🥈 2nd Prize (Rank 3) | **AIIALab** | Harbin Institute of Technology | **XReflection** framework + RDNet | `MS-RDNet` with adversarial perception & depth-consistency merging (Subjective 4.23, PSNR 35.38 dB) |
-| 🥉 3rd Prize (Rank 5) | **YuFans** | NUS & Zhejiang University | RDNet (XReflection model zoo) | Frequency-aware fine-tuning (FFL) + SWA + 8× TTA on OpenRR-5k only (Subjective 3.59, PSNR 34.91 dB) |
-| 🥉 3rd Prize (Rank 6) | **KLETech-CEVI** | KLE Technological University (CEVI) | **XReflection** framework ([Code](https://github.com/CeviKle/NTIRE2026-KLETech-CEVI-SIRR)) | XReflection-based hierarchical encoder–decoder (Subjective 3.57, PSNR 34.54 dB) |
-| Late Sub. | **ACVLAB** | NYCU, NCKU & NVIDIA | RDNet (XReflection model zoo) | `RDNet+` with frozen DINOv2 semantic prior (PSNR 31.69 dB) |
+<table>
+  <thead>
+    <tr>
+      <th align="center">Prize / Rank</th>
+      <th align="center">Team</th>
+      <th align="center">Affiliation</th>
+      <th align="left">Usage &amp; Highlights</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center">🥈 2nd Prize<br><sub>(Rank 3)</sub></td>
+      <td align="center"><strong>AIIALab</strong></td>
+      <td align="center">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./docs/_static/logo_hit_dark.svg">
+          <img src="./docs/_static/logo_hit.svg" alt="HIT Logo" height="34">
+        </picture><br>
+        <sub>Harbin Institute of Technology</sub>
+      </td>
+      <td><strong>XReflection</strong> framework + RDNet · <code>MS-RDNet</code> with adversarial perception &amp; depth-consistency merging (Subjective 4.23, PSNR 35.38 dB)</td>
+    </tr>
+    <tr>
+      <td align="center">🥉 3rd Prize<br><sub>(Rank 5)</sub></td>
+      <td align="center"><strong>YuFans</strong></td>
+      <td align="center">
+        <img src="./docs/_static/logo_nus.svg" alt="NUS Logo" height="32">&nbsp;
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./docs/_static/logo_zju_dark.svg">
+          <img src="./docs/_static/logo_zju.svg" alt="ZJU Logo" height="32">
+        </picture><br>
+        <sub>NUS &amp; Zhejiang University</sub>
+      </td>
+      <td>RDNet (XReflection model zoo) · Frequency-aware fine-tuning (FFL) + SWA + 8× TTA on OpenRR-5k only (Subjective 3.59, PSNR 34.91 dB)</td>
+    </tr>
+    <tr>
+      <td align="center">🥉 3rd Prize<br><sub>(Rank 6)</sub></td>
+      <td align="center"><strong>KLETech-CEVI</strong></td>
+      <td align="center">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./docs/_static/logo_kle_dark.png">
+          <img src="./docs/_static/logo_kle.png" alt="KLE Tech Logo" height="28">
+        </picture><br>
+        <sub>KLE Technological University (CEVI)</sub>
+      </td>
+      <td><strong>XReflection</strong> framework (<a href="https://github.com/CeviKle/NTIRE2026-KLETech-CEVI-SIRR">Code</a>) · Hierarchical encoder–decoder (Subjective 3.57, PSNR 34.54 dB)</td>
+    </tr>
+    <tr>
+      <td align="center">Late Sub.</td>
+      <td align="center"><strong>ACVLAB</strong></td>
+      <td align="center">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./docs/_static/logo_nycu_dark.svg">
+          <img src="./docs/_static/logo_nycu.svg" alt="NYCU Logo" height="28">
+        </picture>&nbsp;
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./docs/_static/logo_ncku_dark.svg">
+          <img src="./docs/_static/logo_ncku.svg" alt="NCKU Logo" height="28">
+        </picture>&nbsp;
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./docs/_static/logo_nvidia_dark.svg">
+          <img src="./docs/_static/logo_nvidia.svg" alt="NVIDIA Logo" height="22">
+        </picture><br>
+        <sub>NYCU, NCKU &amp; NVIDIA</sub>
+      </td>
+      <td>RDNet (XReflection model zoo) · <code>RDNet+</code> with frozen DINOv2 semantic prior (PSNR 31.69 dB)</td>
+    </tr>
+  </tbody>
+</table>
 
 <br>
 
